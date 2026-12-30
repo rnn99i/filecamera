@@ -15,13 +15,14 @@
 
 | 版本 | 适用场景 | 下载 |
 | --- | --- | --- |
-| **v20261202-01（当前版）** | 拍摄中断恢复增强：照片快门预注册、照片/视频防丢失；视频长水印自动换行 | [FileCamera-v20261202-01.apk](https://gitee.com/zjywchenhui/filecamera/releases/download/v20261202-01/FileCamera-v20261202-01.apk) |
-| v20260825-02（稳定旧版） | 仅需拍照和照片水印，长期现场验证稳定 | [巡查相机v20260825-02.apk](https://gitee.com/zjywchenhui/filecamera/releases/download/v20260825-02/%E5%B7%A1%E6%9F%A5%E7%9B%B8%E6%9C%BAv20260825-02.apk) |
+| **v20261231（本仓库修改版，当前版）** | 在上游 v20261202-01 基础上由 AI 修改：相机变焦滑轨与长焦镜头检测、时间水印格式可配置、修改水印日期/时间校验 | [FileCamera-release-20261231.apk](https://github.com/rnn99i/filecamera/releases/download/v20261231/FileCamera-release-20261231.apk) |
+| v20261202-01（上游原版，参考） | 拍摄中断恢复增强：照片快门预注册、照片/视频防丢失；视频长水印自动换行 | [FileCamera-v20261202-01.apk](https://gitee.com/zjywchenhui/filecamera/releases/download/v20261202-01/FileCamera-v20261202-01.apk) |
+| v20260825-02（上游稳定旧版，参考） | 仅需拍照和照片水印，长期现场验证稳定 | [巡查相机v20260825-02.apk](https://gitee.com/zjywchenhui/filecamera/releases/download/v20260825-02/%E5%B7%A1%E6%9F%A5%E7%9B%B8%E6%9C%BAv20260825-02.apk) |
 
-- 当前 `master` 为重构版；不需要视频水印时，优先使用稳定旧版。
-- 重构版改动较大，建议先小范围验证，再批量部署。
+- 当前分支为本仓库修改版（基于上游重构版），首个下载的 v20261231 为正式签名的 release 版；不需要视频水印时，也可选用上游稳定旧版。
+- 修改版改动较大，建议先小范围验证，再批量部署。
 - APK 显示版本为 **1.0**（versionCode `1`）；如果手机已安装更高 versionCode 的版本，请使用 `adb install -r -d` 强制安装。
-- [历史版本](https://gitee.com/zjywchenhui/filecamera/releases) · [当前源码 v20261202-01.zip](https://gitee.com/zjywchenhui/filecamera/archive/refs/tags/v20261202-01.zip)
+- [本仓库历史版本](https://github.com/rnn99i/filecamera/releases) · [上游仓库（Gitee）](https://gitee.com/zjywchenhui/filecamera)
 
 ## 核心功能
 
@@ -52,7 +53,7 @@
 ### 从源码构建
 
 ```bash
-git clone https://gitee.com/zjywchenhui/filecamera.git
+git clone https://github.com/rnn99i/filecamera.git
 cd filecamera/source/filecamera
 ./gradlew assembleDebug
 ```

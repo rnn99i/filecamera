@@ -15,13 +15,14 @@ No ads, no fees, no hidden terms. Photos and videos stay in the app's private fo
 
 | Version | Best for | Download |
 | --- | --- | --- |
-| **v20261202-01 (current)** | Capture recovery hardened with write-ahead photo registration and photo/video loss prevention; long video watermarks wrap automatically | [FileCamera-v20261202-01.apk](https://gitee.com/zjywchenhui/filecamera/releases/download/v20261202-01/FileCamera-v20261202-01.apk) |
-| v20260825-02 (stable legacy) | Photo capture + photo watermarks only; field-proven | [FileCamera v20260825-02 APK](https://gitee.com/zjywchenhui/filecamera/releases/download/v20260825-02/%E5%B7%A1%E6%9F%A5%E7%9B%B8%E6%9C%BAv20260825-02.apk) |
+| **v20261231 (this repo's modified build, current)** | Upstream v20261202-01 + AI modifications: camera zoom slider & telephoto lens detection, configurable time watermark format, date/time validation for watermark editing | [FileCamera-release-20261231.apk](https://github.com/rnn99i/filecamera/releases/download/v20261231/FileCamera-release-20261231.apk) |
+| v20261202-01 (upstream original, reference) | Capture recovery hardened with write-ahead photo registration and photo/video loss prevention; long video watermarks wrap automatically | [FileCamera-v20261202-01.apk](https://gitee.com/zjywchenhui/filecamera/releases/download/v20261202-01/FileCamera-v20261202-01.apk) |
+| v20260825-02 (upstream stable legacy, reference) | Photo capture + photo watermarks only; field-proven | [FileCamera v20260825-02 APK](https://gitee.com/zjywchenhui/filecamera/releases/download/v20260825-02/%E5%B7%A1%E6%9F%A5%E7%9B%B8%E6%9C%BAv20260825-02.apk) |
 
-- `master` is the rewrite. Prefer the stable legacy build if you do not need video watermarks.
-- The rewrite changes a lot; validate on a small scale before broad rollout.
+- The current branch is this repo's modified build (based on the upstream rewrite); the first entry, v20261231, is the formally signed release package. Prefer the upstream stable legacy build if you do not need video watermarks.
+- This derivative changes a lot; validate on a small scale before broad rollout.
 - The APK reports version **1.0** (versionCode `1`). If a higher versionCode is already installed, use `adb install -r -d`.
-- [All releases](https://gitee.com/zjywchenhui/filecamera/releases) · [Source archive v20261202-01.zip](https://gitee.com/zjywchenhui/filecamera/archive/refs/tags/v20261202-01.zip)
+- [Releases of this repo](https://github.com/rnn99i/filecamera/releases) · [Upstream repository (Gitee)](https://gitee.com/zjywchenhui/filecamera)
 
 ## Features
 
@@ -52,7 +53,7 @@ No ads, no fees, no hidden terms. Photos and videos stay in the app's private fo
 ### Build from source
 
 ```bash
-git clone https://gitee.com/zjywchenhui/filecamera.git
+git clone https://github.com/rnn99i/filecamera.git
 cd filecamera/source/filecamera
 ./gradlew assembleDebug
 ```
